@@ -1,0 +1,35 @@
+MI TIENDA - cómo ponerla en tu teléfono (gratis)
+
+ARCHIVOS: index.html, manifest.webmanifest, sw.js, icon-192.png, icon-512.png
+Los 5 tienen que ir juntos, en la misma carpeta, sin cambiarles el nombre.
+
+1) SUBIR A GITHUB
+   - Entra a github.com con tu cuenta y crea un repositorio nuevo (por ejemplo: mitienda). Público.
+   - Toca "uploading an existing file" y sube los 5 archivos. Luego "Commit changes".
+
+2) ACTIVAR GITHUB PAGES
+   - En el repositorio: Settings > Pages.
+   - En "Branch" elige main y la carpeta / (root). Guarda.
+   - Espera 1 o 2 minutos. Te dará un enlace como:
+     https://TUUSUARIO.github.io/mitienda/
+
+3) INSTALAR EN EL TELÉFONO
+   - Abre ese enlace en Chrome (Android) CON internet, una sola vez.
+   - Menú de Chrome (3 puntos) > "Instalar aplicación" o "Añadir a pantalla de inicio".
+   - Desde ese momento funciona sin internet.
+
+4) PRIMEROS PASOS EN LA APP
+   - Ajustes: pon cuánto vale 1 USD y 1 MXN en CUP, y tu ganancia general (50% por defecto).
+   - Productos: toca + y agrega nombre, código (puedes escanearlo), foto, costo y moneda.
+   - Catálogo: "Compartir" genera imágenes para mandar por WhatsApp o Telegram.
+   - IPV: elige el día y guarda el PDF con el botón de imprimir.
+
+IMPORTANTE
+   - Los datos se guardan SOLO en tu teléfono. Usa Ajustes > Guardar copia de vez en cuando.
+   - No borres los datos del navegador/Chrome ni desinstales la app sin hacer copia antes.
+   - El lector de códigos funciona en Chrome para Android. Un lector Bluetooth/USB también sirve:
+     funciona como teclado dentro de los campos de código.
+
+OPCIONAL: CONVERTIRLA EN APK
+   - Entra a pwabuilder.com (gratis), pega el enlace de GitHub Pages y elige Android.
+   - Te baja un paquete que puedes instalar. No pude probar este paso desde aquí.
